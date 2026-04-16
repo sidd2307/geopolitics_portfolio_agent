@@ -1,0 +1,11 @@
+streamlit
+yfinance
+pandas
+numpy
+langchain
+langchain-groq
+langgraph
+feedparser
+plotly
+scipy
+scikit-learn
